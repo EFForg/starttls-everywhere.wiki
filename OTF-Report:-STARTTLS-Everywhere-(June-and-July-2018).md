@@ -44,7 +44,7 @@ In hindsight, these are some challenges we've faced and are planning on ironing 
  -  Manual list management combined with automated list submissoin. We should have automated list management before automating list submission; doing the opposite has caused significant delay and overhead in deploying secure and timely updates to the list.
  - Lack of an existing secure update channel.  Distributing HTTPS-pinning policy lists across the web is relatively easy since it can happen regularly through existing channels in clients like browser or web-ex updates. Something that may help would be to write something beyond [this cronjob](https://github.com/EFForg/starttls-everywhere/blob/master/scripts/starttls-policy.cron.d) -- possibly a Linux daemon-- to act as the canonical or default update channel. The lack of an easy-to-install universal tool for secure list updates that MTA operators feel comfortable installing on their mailservers has made it difficult to deploy the list to clients. We originally considered doing it through a Certbot plugin such that updates happen next to automated renewals-- but we are reconsidering forcing MTAs to install Certbot in order to obtain the canonical update channel.
 ### Ongoing work (next milestones)
- - Planning out secure update channel deployment.
+ - Planning out secure update channel [packaging and deployment](https://github.com/EFForg/starttls-everywhere/wiki/Packaging-and-distributing-the-policy-list).
  - Following and integrating MTA-STS and TLSRPT drafts in some way.
  - Ramping up development of MTA configuration tools for list support.
  - Further automating list validation and submission process.
