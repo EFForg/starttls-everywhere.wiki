@@ -1,6 +1,4 @@
 
-## OTF Report: STARTTLS Everywhere (June and July)
-
 The past couple of months have seen a significant amount of development
 and iteration on STARTTLS Everywhere.
 
